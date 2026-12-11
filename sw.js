@@ -1,4 +1,4 @@
-const CACHE_NAME = 'beijing-guide-v1';
+const CACHE_NAME = 'beijing-guide-v2';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', event => {
