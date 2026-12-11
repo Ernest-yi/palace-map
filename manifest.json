@@ -1,0 +1,8 @@
+{
+  "name": "北京 5 天 4 夜隨身指南",
+  "short_name": "北京指南",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#741215",
+  "theme_color": "#9B1D20"
+}
